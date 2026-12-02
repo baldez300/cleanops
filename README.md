@@ -2,11 +2,21 @@
 
 Itsenäinen Kotovan rekrytointitehtävää varten toteutettu demo. Ei Kotovan tuote eikä yhteyksiä yrityksen järjestelmiin. Kaikki työntekijät, asiakkaat ja käynnit ovat kuvitteellisia.
 
+[Kokeile demoa selaimessa](https://baldez300.github.io/cleanops/)
+
+[Vapaaehtoinen videoesittely (YouTube)](https://youtu.be/Y9PBolXWFQI)
+
 ## Ongelma ja rajaus
 
 Työnjohtajan pitää osoittaa avoin kotisiivouskäynti työntekijälle ja hoitaa poissaolon vuoksi vapautuneet käynnit. CleanOps tunnistaa samana päivänä kaikki poissaolosta kärsivät käynnit ja näyttää vaihtoehtoiset työntekijät perusteluineen. Työnjohtaja vahvistaa valinnan itse.
 
 Yksi ruutu, yksi kiinteä esimerkkipäivä (30.11.2026), ei kirjautumista, backendia, tekoälypalvelua tai oikeita henkilötietoja. Selainkohtainen localStorage pitää arvioijien muutokset erillään eri selaimissa. Saman selaimen useita välilehtiä ei synkronoida: käytä yhtä välilehteä.
+
+## Kuvankaappaukset
+
+![Päivän yhteenveto: viidestä käynnistä kolme on vahvistettu ja kaksi vaatii toimenpiteitä.](docs/images/paivan-yhteenveto.png)
+
+![Työntekijän valinta käynnille A: Mikkoa ei voi valita, koska hänellä on päällekkäinen käynti klo 10–12.](docs/images/tyontekijan-valinta.png)
 
 ## Käynnistys
 
@@ -82,18 +92,9 @@ Paikallinen tarkistus 28.11.2026: 19 yksikkötestiä ja 6 Chromium-selaintestiä
 
 ## Julkaiseminen
 
-`npm run build` tuottaa staattiset tiedostot `dist`-hakemistoon. Ne voi julkaista staattiseen verkkopalveluun. Reititys on yhdellä sivulla eikä tarvitse palvelinreititystä. Julkaisuosoitetta ei vielä ole: tämä versio on paikallinen.
+Demo julkaistaan GitHub Pagesiin. Kun muutos viedään `main`-haaraan, GitHub Actions ajaa yksikkötestit, rakentaa sivuston ja julkaisee sen.
 
 ## AI-avun käyttö ja oma vastuu
 
 Hyödynsin Codexia toteutuksen ja testien rakentamisessa. Kävin itse läpi keskeiset säännöt ja työnkulut, ajoin testit ja tarkistin, että ymmärrän ratkaisun. Pystyn selittämään esimerkiksi päällekkäisyystarkistuksen, poissaolon vaikutukset ja paikallisen tallennuksen rajoitukset.
 
-## Selitä demo omin sanoin
-
-1. Miksi rajattiin yhteen päivään ja paikalliseen tallennukseen?
-2. Miten päällekkäisyys tunnistetaan, ja mitä ajallisesti käytettävissä ei takaa?
-3. Miksi poissaolo vaikuttaa kaikkiin päivän käynteihin?
-4. Miksi ehdotus tarkistetaan uudelleen ennen vahvistusta?
-5. Mitä pitäisi muuttaa, jos kaksi työnjohtajaa käyttäisi tuotantojärjestelmää yhtä aikaa?
-
-Ensin toimiva peruspolku, sitten poikkeukset ja vasta sen jälkeen lisäominaisuudet.
